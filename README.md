@@ -1,4 +1,4 @@
-<a href="https://ilke-kas.github.io"><img src="https://ilke-kas.github.io/assets/images/og-card.png" alt="Ilke Kas, Ph.D. Candidate in Robotics and Machine Learning" width="100%"></a>
+<a href="https://ilke-kas.github.io"><img src="assets/banner.png" alt="Ilke Kas, Ph.D. Candidate: Robotics, Machine Learning, Wearable Sensing, Human-AI Interaction" width="100%"></a>
 
 ## Hi, I'm Ilke 👋
 
